@@ -19,3 +19,9 @@ Player 2 [O] continues.
 "#"   "O"   "#"
 
 "#"   "#"   "#"
+
+
+***
+
+
+[Next >](https://github.com/mattes2008/TicTacToe/wiki/Victory)
