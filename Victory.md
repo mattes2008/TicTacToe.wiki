@@ -19,3 +19,9 @@ If you chose three of these fields, the messagebar will become yellow and you ca
 "#"   "X"   "O"
 
 "#"   "#"   "X"
+
+
+***
+
+
+[< Last](https://github.com/mattes2008/TicTacToe/wiki/Start)  -  [Next >](https://github.com/mattes2008/TicTacToe/wiki/Remis)
