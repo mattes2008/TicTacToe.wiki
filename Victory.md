@@ -1,4 +1,4 @@
-On this page you'll get to know how to win.
+On this page, you'll get to know how to win.
 
 ***
 
