@@ -17,3 +17,8 @@ The messagebar becomes green and there will be a draw-text.
 "O"   "X"   "X"
 
 "X"   "O"   "X"
+
+
+***
+
+[< Last](https://github.com/mattes2008/TicTacToe/wiki/Victory)
