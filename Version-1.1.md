@@ -15,4 +15,4 @@
 
 ## **Status:**
 
-### `latest`
+### `deprecated`
